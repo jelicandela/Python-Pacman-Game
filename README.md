@@ -1,4 +1,4 @@
-# 🕹️ Pacman Game (Python OOP)
+# 🕹️ Pacman Game
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
 ![Pygame](https://img.shields.io/badge/Library-Pygame-green)
@@ -46,3 +46,32 @@ classDiagram
         +update_ai(target_x, target_y, board)
         +draw()
     }
+
+## 🎮 Controls
+
+| Action | Key |
+| :--- | :--- |
+| **Move Up** | ⬆️ Arrow Key Up |
+| **Move Down** | ⬇️ Arrow Key Down |
+| **Move Left** | ⬅️ Arrow Key Left |
+| **Move Right** | ➡️ Arrow Key Right |
+
+---
+
+## 💻 How to Run
+
+Follow these steps to get the game running on your local machine:
+
+### 1. Clone the repository
+```bash
+git clone [https://github.com/jelicandela/Pacman-Game.git]
+
+### 2. Install Pygame
+
+Ensure you have Python installed, then run:
+```bash
+pip install pygame
+
+### 3. Run the Game
+```bash
+python pacman.py
